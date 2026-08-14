@@ -6,7 +6,7 @@ BuyNest is a responsive ecommerce marketplace application for browsing products,
 
 This repository is the JavaScript/JSX version of the application.
 
-- React source uses **JavaScript and JSX** only; there are no `.ts` or `.tsx` source files.
+- React source uses **JavaScript and JSX**.
 - Desktop navigation remains in the upper navigation bar.
 - Mobile navigation switches to a **three-line hamburger menu** and opens the available navigation options when tapped.
 - The browser tab uses the BuyNest shopping-bag favicon.
